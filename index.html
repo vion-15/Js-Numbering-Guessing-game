@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="/style/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section class="mulai" id="mulai">
+            <h1>Number Guessing Game (0 - 100)</h1>
+            <button id="mulai">Mulai</button>
+        </section>
+        <section class="play" id="play">
+            <div id="random"></div>
+            <form action="">
+                <input type="text" placeholder="0" id="jawaban" name="jawab">
+            </form>
+            <div class="tombol">
+                <button style="background-color: green;" id="tebak">Tebak</button>
+                <button style="background-color: blue;" id="restart">restart</button>
+            </div>
+            <section class="histori">
+                <div>
+                    <h1>histori :</h1>
+                    <p id="histori"></p>
+                </div>
+            </section>
+        </section>
+    </main>
+</body>
+</html>

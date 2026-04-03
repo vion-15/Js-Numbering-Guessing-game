@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mulai {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20%;
+    gap: 20px; 
+}
+
+.mulai button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: orange;
+    color: white;
+}
+
+.play {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3%;
+    gap: 20px;
+}
+
+.play #random {
+    border: 3px solid black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.play form input {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+}
+
+.play .tombol {
+    display: flex;
+    gap: 10px;
+}
+
+.play .tombol button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+}
+
+.histori {
+    border: 2px solid black;
+    width: 400px;
+    height: 450px;
+    padding: 10px;
+}
